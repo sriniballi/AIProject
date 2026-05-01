@@ -1,0 +1,11 @@
+langchain_openai
+langchain_classic
+python-dotenv
+langchain_openai
+scikit-learn
+langchain
+streamlit
+PyPDF2
+faiss-cpu
+regex
+

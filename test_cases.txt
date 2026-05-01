@@ -1,0 +1,65 @@
+    ```
+    Test Case ID: TC-001
+    Description: Valid login with correct email and password
+    Steps:
+    1. Open the login page
+    2. Enter a valid email address and correct password
+    3. Press the login button
+    Expected Result: User is successfully logged in and redirected to the dashboard
+
+    Test Case ID: TC-002
+    Description: Invalid login with incorrect password
+    Steps:
+    1. Open the login page
+    2. Enter a valid email address and incorrect password
+    3. Press the login button
+    Expected Result: An error message is shown indicating the login attempt was unsuccessful
+
+    Test Case ID: TC-003
+    Description: Invalid login with non-existing email
+    Steps:
+    1. Open the login page
+    2. Enter a non-existing email and any password
+    3. Press the login button
+    Expected Result: An error message is shown indicating the login attempt was unsuccessful
+
+    Test Case ID: TC-004
+    Description: Empty email field
+    Steps:
+    1. Open the login page
+    2. Leave the email field empty and enter a password
+    3. Press the login button
+    Expected Result: An error message is shown indicating that the email field cannot be left empty
+
+    Test Case ID: TC-005
+    Description: Empty password field
+    Steps:
+    1. Open the login page
+    2. Enter an email and leave the password field empty
+    3. Press the login button
+    Expected Result: An error message is shown indicating that the password field cannot be left empty
+
+    Test Case ID: TC-006
+    Description: Enter letters or special characters in the password field
+    Steps:
+    1. Open the login page
+    2. Enter an email and letters or special characters as the password
+    3. Press the login button
+    Expected Result: An error message is shown indicating that the password is incorrect
+
+    Test Case ID: TC-007
+    Description: Enter a password lesser than the minimum required length
+    Steps:
+    1. Open the login page
+    2. Enter an email and a password shorter than the minimum required length
+    3. Press the login button
+    Expected Result: An error message is shown indicating that the password is too short
+
+    Test Case ID: TC-008
+    Description: Enter a password greater than the maximum allowed length
+    Steps:
+    1. Open the login page
+    2. Enter an email and a password longer than the maximum allowed length
+    3. Press the login button
+    Expected Result: An error message is shown indicating that the password is too long
+    ```
