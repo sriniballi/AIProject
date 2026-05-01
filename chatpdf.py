@@ -145,7 +145,7 @@ def get_conversational_chain():
 
      temperature=0.3,
 
-     api_key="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"# or set it via env variable
+     api_key=OPENAI_KEY# or set it via env variable
 
     )
 

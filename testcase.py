@@ -9,7 +9,7 @@ load_dotenv()
 api_key = os.getenv("OPENAI_API_KEY")
 
 # Initialize Chat Model (GPT-4)
-llm = ChatOpenAI(api_key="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", model="gpt-4")
+llm = ChatOpenAI(api_key=api_key, model="gpt-4")
 #llm = OpenAI(api_key=api_key, model="gpt-4")
 
 # Prompt Template for Generating Test Cases
